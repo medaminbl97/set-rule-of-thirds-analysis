@@ -1,0 +1,23 @@
+{
+	"name": "Python Alpine Dev",
+	"build": {
+	  "dockerfile": "Dockerfile"
+	},
+	"customizations": {
+		"vscode": {
+
+			
+			"settings": {
+				"python.pythonPath": "/usr/local/bin/python",
+				"terminal.integrated.defaultProfile.linux": "bash"
+			},
+			"extensions": [
+				"ms-python.python",
+				"ms-python.vscode-pylance"
+			]
+		}
+	},
+	"postCreateCommand": "pip install -r requirements.txt",
+	"remoteUser": "root"
+  }
+  

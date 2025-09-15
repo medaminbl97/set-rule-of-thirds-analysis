@@ -1,0 +1,21 @@
+Participant ID,Image ID,Total Fixation Duration,AOI Duration
+P10,image10_center,9054.0,8684.0
+P10,image10_thirds,9000.0,6938.0
+P10,image1_center,9017.0,3617.0
+P10,image1_thirds,9000.0,2671.0
+P10,image2_center,9003.0,7410.0
+P10,image2_thirds,9000.0,4446.0
+P10,image3_center,9000.0,6122.0
+P10,image3_thirds,9000.0,1631.0
+P10,image4_center,8960.0,7450.0
+P10,image4_thirds,9000.0,1656.0
+P10,image5_center,9000.0,8046.0
+P10,image5_thirds,8973.0,4123.0
+P10,image6_center,9000.0,8470.0
+P10,image6_thirds,5996.0,3753.0
+P10,image7_center,9000.0,4430.0
+P10,image7_thirds,9017.0,1027.0
+P10,image8_center,9017.0,5270.0
+P10,image8_thirds,9000.0,3653.0
+P10,image9_center,9017.0,8064.0
+P10,image9_thirds,9027.0,7467.0
